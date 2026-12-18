@@ -11,7 +11,7 @@
   "filename": "eglantine-linux-x86_64.zip",
   "packageType": "archive",
   "entryFilename": "eden-cli",
-  "version": "build-212",
+  "version": "v1.0.1",
   "runtime": "seamless",
   "requiresAddon": "catui-seamless",
   "platforms": [
@@ -22,9 +22,9 @@
   ],
   "repository": "https://github.com/Djihads80/Eglantine",
   "icon": "icon.svg",
-  "upstreamRelease": "build-212",
-  "upstreamDownloadUrl": "https://github.com/Djihads80/Eglantine/releases/download/build-212/eglantine-linux-x86_64.AppImage",
-  "upstreamSha256": "38815ac9f006ed7f1d3218c969da4fce2e9a2f782ee4ab5afcbd63bef74cf2e5",
+  "upstreamRelease": "v1.0.1",
+  "upstreamDownloadUrl": "https://github.com/Djihads80/Eglantine/releases/download/v1.0.1/eglantine-linux-x86_64.AppImage",
+  "upstreamSha256": "4e23fa54984fb63c6324ced362b4a7107572d6132658a98ea6c7668de8c5a0d1",
   "retroachievements": {
     "supported": false,
     "mode": "unavailable",

@@ -11,7 +11,7 @@
   "filename": "lichii-linux-x86_64.zip",
   "packageType": "archive",
   "entryFilename": "eden-cli",
-  "version": "build-88",
+  "version": "build-715",
   "runtime": "seamless",
   "requiresAddon": "catui-seamless",
   "platforms": [
@@ -22,9 +22,9 @@
   ],
   "repository": "https://github.com/zortos293/Lichii",
   "icon": "icon.png",
-  "upstreamRelease": "build-88",
-  "upstreamDownloadUrl": "https://github.com/zortos293/Lichii/releases/download/build-88/lichii-linux-x86_64.AppImage",
-  "upstreamSha256": "8ddfcb03cffb9761d1532751eb6e68a1cb8a225da38ac1a55b6fe5b190691be0",
+  "upstreamRelease": "build-715",
+  "upstreamDownloadUrl": "https://github.com/zortos293/Lichii/releases/download/build-715/lichii-linux-x86_64.AppImage",
+  "upstreamSha256": "da0b31f789c4fa271bc53be08aa15a68442cc7dc633681e28208e975fde80d94",
   "retroachievements": {
     "supported": false,
     "mode": "unavailable",
