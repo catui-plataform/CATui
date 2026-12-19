@@ -15,7 +15,7 @@
   "filename": "shadps4-linux-x86_64.zip",
   "packageType": "archive",
   "entryFilename": "Shadps4-sdl.AppImage",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "runtime": "seamless",
   "requiresAddon": "catui-seamless",
   "platforms": [
@@ -26,9 +26,9 @@
   ],
   "repository": "https://github.com/shadps4-emu/shadPS4",
   "icon": "icon.png",
-  "upstreamRelease": "v.0.20.0",
-  "upstreamDownloadUrl": "https://github.com/shadps4-emu/shadPS4/releases/download/v.0.20.0/shadps4-linux-sdl-0.20.0.zip",
-  "upstreamSha256": "be25d0324cd7b74068d32cdb66fa1b7b1e7bb499b062be51c7006d27d41d4255",
+  "upstreamRelease": "v.0.21.0",
+  "upstreamDownloadUrl": "https://github.com/shadps4-emu/shadPS4/releases/download/v.0.21.0/shadps4-linux-sdl-0.21.0.zip",
+  "upstreamSha256": "7c41c58254461d742b5edf564e23795697b63e9e46de11d0e1ed67bd2cbaae68",
   "retroachievements": {
     "supported": false,
     "mode": "unavailable",

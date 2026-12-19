@@ -15,7 +15,7 @@
   "filename": "shadps4-windows-x86_64.zip",
   "packageType": "archive",
   "entryFilename": "shadPS4.exe",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "runtime": "seamless",
   "requiresAddon": "catui-seamless",
   "platforms": [
@@ -26,9 +26,9 @@
   ],
   "repository": "https://github.com/shadps4-emu/shadPS4",
   "icon": "icon.png",
-  "upstreamRelease": "v.0.20.0",
-  "upstreamDownloadUrl": "https://github.com/shadps4-emu/shadPS4/releases/download/v.0.20.0/shadps4-win64-sdl-2026-0.20.0.zip",
-  "upstreamSha256": "d5cdc55c57e85e5fe44ff867b420246dc832077356d943ccc43c5d950c878b37",
+  "upstreamRelease": "v.0.21.0",
+  "upstreamDownloadUrl": "https://github.com/shadps4-emu/shadPS4/releases/download/v.0.21.0/shadps4-win64-sdl-0.21.0.zip",
+  "upstreamSha256": "95295b8f109663f70c2dac685e6232aa97be1353f6ed0a5d5e0c5dd24a797d88",
   "retroachievements": {
     "supported": false,
     "mode": "unavailable",

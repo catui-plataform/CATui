@@ -25,7 +25,7 @@ Each `SOURCE.md` records the download URL and archive/binary checksums. The
 catalog builder validates ELF format, shared library type and CPU architecture.
 Publishing is for manual CATui testing and does not establish game compatibility.
 
-Linux x86_64 Seamless packages now include Eden 0.2.1, shadPS4 0.20.0, Cemu 2.6,
+Linux x86_64 Seamless packages now include Eden 0.2.1, shadPS4 0.21.0, Cemu 2.6,
 RPCS3 0.0.43-20371 and PCSX2 2.8.2. Each package contains its official Linux
 AppImage inside a ZIP, with the exact entry declared in the manifest. The
 shadPS4 ZIP is retained byte for byte; the other official AppImages are wrapped
