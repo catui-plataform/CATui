@@ -1,8 +1,9 @@
 # Store
 
 CATui packages are organized as `<platform>/<architecture>/<category>/<emulator>/`.
-Current targets: `windows/x86_64` and `linux/x86_64`. Categories are `cores` (Libretro) and `seamless`
-(complete native emulator distributions). Future targets can use `android`,
+Current targets: `windows/x86_64` and `linux/x86_64`. Categories are `cores` (Libretro), `seamless`
+(complete native emulator distributions) and `tools` (programs CATui itself runs, `runtime: "tool"`: FFmpeg, which
+the native CATui uses for the GIFs and videos of the media of the home; the Godot CATui ignores this category). Future targets can use `android`,
 `macos`, and architectures `x86_64`, `x86_32`, `arm64`, `arm32`.
 
 `catalog.json` schema 2 declares each package's target, runtime, version, SHA-256,

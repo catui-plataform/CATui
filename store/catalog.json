@@ -583,6 +583,49 @@
       "verified": true
     },
     {
+      "id": "ffmpeg",
+      "title": "FFmpeg",
+      "author": "FFmpeg",
+      "system": "",
+      "description": "Reads GIFs and videos of any format for the media of the home.",
+      "extensions": [],
+      "filename": "ffmpeg-linux-x86_64.zip",
+      "packageType": "archive",
+      "entryFilename": "ffmpeg",
+      "version": "9.1",
+      "platforms": [
+        "linux"
+      ],
+      "architectures": [
+        "x86_64"
+      ],
+      "repository": "https://github.com/BtbN/FFmpeg-Builds",
+      "license": "GPL-3.0-or-later",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "upstreamRelease": "autobuild-2026-12-18-12-47",
+      "upstreamDownloadUrl": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-18-12-47/ffmpeg-n9.1-55-g7b14643730-linux64-gpl-9.1.tar.xz",
+      "upstreamSha256": "9932eca5825b9d43d00e653fe17f249c3aa6730ff8e0c3dfb17273de10f7e66b",
+      "coreId": "ffmpeg",
+      "category": "tools",
+      "runtime": "tool",
+      "packageVersion": "9.1",
+      "buildVersion": "1fb2b3df499d",
+      "size": "67.8 MB",
+      "sizeBytes": 71133186,
+      "sha256": "1fb2b3df499dcc0661e39aa8af0caf54b7261e04679e76dfc48bccea2848ad91",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/linux/x86_64/tools/ffmpeg/ffmpeg-linux-x86_64.zip",
+      "platform": "linux",
+      "architecture": "x86_64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/linux/x86_64/tools/ffmpeg/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
+    },
+    {
       "id": "cemu",
       "title": "Cemu",
       "author": "Cemu",
@@ -1657,6 +1700,49 @@
       "iconFile": "icon.png",
       "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/seamless/shadps4/icon.png",
       "verified": true
+    },
+    {
+      "id": "ffmpeg",
+      "title": "FFmpeg",
+      "author": "FFmpeg",
+      "system": "",
+      "description": "Reads GIFs and videos of any format for the media of the home.",
+      "extensions": [],
+      "filename": "ffmpeg-windows-x86_64.zip",
+      "packageType": "archive",
+      "entryFilename": "ffmpeg.exe",
+      "version": "9.1",
+      "platforms": [
+        "windows"
+      ],
+      "architectures": [
+        "x86_64"
+      ],
+      "repository": "https://github.com/BtbN/FFmpeg-Builds",
+      "license": "GPL-3.0-or-later",
+      "icon": "res://assets/images/catui/catui_placeholder.png",
+      "upstreamRelease": "autobuild-2026-12-18-12-47",
+      "upstreamDownloadUrl": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-18-12-47/ffmpeg-n9.1-55-g7b14643730-win64-gpl-9.1.zip",
+      "upstreamSha256": "b626f16e52fa370bd65dea03f2dd1e92bd25dc576d284416a7cdad56f2a11522",
+      "coreId": "ffmpeg",
+      "category": "tools",
+      "runtime": "tool",
+      "packageVersion": "9.1",
+      "buildVersion": "17f853e7e20e",
+      "size": "64.0 MB",
+      "sizeBytes": 67122338,
+      "sha256": "17f853e7e20e261e9b88f419efcd17bff52b29986fd47cf7433d94db9d208881",
+      "downloadUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/tools/ffmpeg/ffmpeg-windows-x86_64.zip",
+      "platform": "windows",
+      "architecture": "x86_64",
+      "iconFile": "icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/catui-plataform/CATui/main/store/windows/x86_64/tools/ffmpeg/icon.png",
+      "verified": true,
+      "retroachievements": {
+        "supported": false,
+        "mode": "unavailable",
+        "consoleIds": []
+      }
     }
   ]
 }

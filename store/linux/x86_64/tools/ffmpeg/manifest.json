@@ -1,0 +1,24 @@
+{
+  "id": "ffmpeg",
+  "title": "FFmpeg",
+  "author": "FFmpeg",
+  "system": "",
+  "description": "Reads GIFs and videos of any format for the media of the home.",
+  "extensions": [],
+  "filename": "ffmpeg-linux-x86_64.zip",
+  "packageType": "archive",
+  "entryFilename": "ffmpeg",
+  "version": "9.1",
+  "platforms": [
+    "linux"
+  ],
+  "architectures": [
+    "x86_64"
+  ],
+  "repository": "https://github.com/BtbN/FFmpeg-Builds",
+  "license": "GPL-3.0-or-later",
+  "icon": "icon.png",
+  "upstreamRelease": "autobuild-2026-12-18-12-47",
+  "upstreamDownloadUrl": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-18-12-47/ffmpeg-n9.1-55-g7b14643730-linux64-gpl-9.1.tar.xz",
+  "upstreamSha256": "9932eca5825b9d43d00e653fe17f249c3aa6730ff8e0c3dfb17273de10f7e66b"
+}

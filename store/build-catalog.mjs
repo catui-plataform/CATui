@@ -63,7 +63,7 @@ for (const platform of platforms) {
   for (const architecture of directories(join(store, platform)).sort()) {
     if (!['x86_64', 'x86_32', 'arm64', 'arm32'].includes(architecture)) throw new Error(`Invalid architecture: ${architecture}`);
     for (const category of directories(join(store, platform, architecture)).sort()) {
-      if (!['cores', 'seamless'].includes(category)) throw new Error(`Invalid runtime category: ${category}`);
+      if (!['cores', 'seamless', 'tools'].includes(category)) throw new Error(`Invalid runtime category: ${category}`);
       const group = join(store, platform, architecture, category);
       const folders = directories(group).sort((a, b) => {
         const ai = coreOrder.indexOf(a), bi = coreOrder.indexOf(b);
@@ -99,9 +99,9 @@ for (const platform of platforms) {
           const magic = packageType === 'archive' ? '504b0304' : '4d5a';
           if (bytes.subarray(0, magic.length / 2).toString('hex') !== magic) throw new Error(`Invalid package binary: ${key}`);
         }
-        if (category === 'seamless') {
+        if (category === 'seamless' || category === 'tools') {
           if (packageType !== 'archive' || platform === 'windows' && !entry.toLowerCase().endsWith('.exe')) {
-            throw new Error(`Seamless packages must specify the exact archived executable: ${key}`);
+            throw new Error(`Seamless and tool packages must specify the exact archived executable: ${key}`);
           }
           if (platform === 'linux') {
             const binary = archivedEntry(bytes, entry);
@@ -109,7 +109,7 @@ for (const platform of platforms) {
             if (binary.length < 64 || binary.subarray(0, 4).toString('hex') !== '7f454c46' ||
                 binary[4] !== (['x86_64', 'arm64'].includes(architecture) ? 2 : 1) || binary[5] !== 1 ||
                 ![2, 3].includes(binary.readUInt16LE(16)) || binary.readUInt16LE(18) !== machines[architecture]) {
-              throw new Error(`Invalid Linux Seamless executable or architecture: ${key}`);
+              throw new Error(`Invalid Linux executable or architecture: ${key}`);
             }
           }
         }
@@ -119,7 +119,7 @@ for (const platform of platforms) {
         const consoles = raConsoles[folder] || [];
         items.push({
           ...manifest, id, coreId: id, filename, category,
-          runtime: category === 'seamless' ? 'seamless' : 'libretro',
+          runtime: category === 'seamless' ? 'seamless' : category === 'tools' ? 'tool' : 'libretro',
           version: manifest.version || sha256.slice(0, 12), packageVersion: manifest.version || '',
           buildVersion: sha256.slice(0, 12), size: `${(bytes.length / (1024 * 1024)).toFixed(1)} MB`,
           sizeBytes: bytes.length, sha256, downloadUrl: `${baseUrl}/${filename}`, packageType,
